@@ -9,7 +9,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const [user, myRole] = await Promise.all([verifySession(), getCurrentShopRole()]);
 
   return (
-    <AppShell userName={user.name} userEmail={user.email} myRole={myRole}>
+    <AppShell userName={user.name} userEmail={user.email} myRole={myRole}> 
       {children}
     </AppShell>
   );
